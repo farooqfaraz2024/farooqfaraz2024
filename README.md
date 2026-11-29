@@ -44,6 +44,18 @@ Portfolio projects on public or synthetic data. They mirror the kind of work I d
 | **−30%** BigQuery cost, **−20% / −50%** vendor cost | Query optimisation and RFP negotiation |
 | **~50%** of numbers reach ExCo, **~20%** the CEO | Proactive insights instead of reports on request |
 
+
+## 📰 Published Articles
+<details>
+<summary><b>📚 View all articles (1)</b></summary>
+<br>
+
+| # | Article | Description | Published |
+|---|---|---|---|
+| 1 | [The Python Libraries Developers Actually Use (and the Five to Watch in 2027)](https://www.linkedin.com/feed/update/urn:li:activity:7532200160735686657/) | A data-driven look at the most-used Python libraries, from survey data on 30,000+ developers checked against live PyPI downloads. Includes a 70-second video summary and five libraries to watch in 2027. | LinkedIn · Nov 2026 |
+
+</details>
+
 ---
 
 ## 🛠️ Tech stack
