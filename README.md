@@ -50,6 +50,7 @@ Portfolio projects on public or synthetic data. They mirror the kind of work I d
 
 <summary><b>📚 View all articles (2)</b></summary>
 <br>
+
 | # | Article | Description | Published |
 |---|---|---|---|
 | 2 | [Python Libraries 2026, Slide by Slide: The Data Behind the Trends](https://www.linkedin.com/pulse/python-libraries-2026-slide-data-behind-trends-muhammad-farooq-faraz-vy6we) | Part 2 of the series: every chart explained, covering data wrangling, machine learning, web APIs, PyPI downloads, five libraries to watch in 2027, and a starter stack for each role. | LinkedIn · Dec 2026 |
