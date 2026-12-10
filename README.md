@@ -46,16 +46,16 @@ Portfolio projects on public or synthetic data. They mirror the kind of work I d
 
 
 ## 📰 Published Articles
+
 <details>
-
-<summary><b>📚 View all articles (2)</b></summary>
+<summary><b>📚 View all articles (3)</b></summary>
 <br>
-
-| # | Article | Description | Published |
-|---|---|---|---|
-| 2 | [Python Libraries 2026, Slide by Slide: The Data Behind the Trends](https://www.linkedin.com/pulse/python-libraries-2026-slide-data-behind-trends-muhammad-farooq-faraz-vy6we) | Part 2 of the series: every chart explained, covering data wrangling, machine learning, web APIs, PyPI downloads, five libraries to watch in 2027, and a starter stack for each role. | LinkedIn · Dec 2026 |
-| 1 | [The Python Libraries Developers Actually Use (and the Five to Watch in 2027)](https://www.linkedin.com/feed/update/urn:li:activity:7532200160735686657/) | A data-driven look at the most-used Python libraries, from survey data on 30,000+ developers checked against live PyPI downloads. Includes a 70-second video summary. | LinkedIn · Nov 2026 |
-
+<table>
+<tr><th>#</th><th>Article</th><th>Description</th><th>Published</th></tr>
+<tr><td>3</td><td><a href="https://lnkd.in/p/eX-qfrUx">BigQuery vs Databricks vs Snowflake: Which One Fits Your Team?</a></td><td>A 10-slide practitioner's guide comparing architecture, pricing models, strengths and ecosystems, with a decision guide for data and analytics teams.</td><td>LinkedIn · Dec 2026</td></tr>
+<tr><td>2</td><td><a href="https://www.linkedin.com/pulse/python-libraries-2026-slide-data-behind-trends-muhammad-farooq-faraz-vy6we">Python Libraries 2026, Slide by Slide: The Data Behind the Trends</a></td><td>Part 2 of the series: every chart explained, covering data wrangling, machine learning, web APIs, PyPI downloads, five libraries to watch in 2027, and a starter stack for each role.</td><td>LinkedIn · Dec 2026</td></tr>
+<tr><td>1</td><td><a href="https://www.linkedin.com/feed/update/urn:li:activity:7532200160735686657/">The Python Libraries Developers Actually Use (and the Five to Watch in 2027)</a></td><td>A data-driven look at the most-used Python libraries, from survey data on 30,000+ developers checked against live PyPI downloads. Includes a 70-second video summary.</td><td>LinkedIn · Nov 2026</td></tr>
+</table>
 </details>
 
 ---
